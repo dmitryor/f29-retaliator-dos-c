@@ -1,0 +1,19 @@
+{
+  "name": "Open Watcom 2.0 beta",
+  "source_repository": "https://github.com/open-watcom/open-watcom-v2",
+  "source_release": "2026-08-01-Build",
+  "source_asset": "https://github.com/open-watcom/open-watcom-v2/releases/download/2026-08-01-Build/ow-snapshot.tar.xz",
+  "builds": {
+    "snapshot-linux-x86_64": {
+      "observed_version": "Aug  1 2026 04:24:49",
+      "sha256": {
+        "binl64/wcl": "285de97512cf700b2133fd061520781c45bc683a2d279bc49928461230545d5a",
+        "binl64/wlink": "f44b416bd4506572ff077a2298174de404c8ff5dc1e80edf9d2b577f91ae5259",
+        "binl64/wmake": "54e0a9d53eee323da3210a6a01cdc4f499681120bffe26c1ea8f60f251565405",
+        "binl64/wdump": "74282d0b263015636b9eb00172c5007e593155aaf829e788a80b4e3e0ccb815a",
+        "binw/wd.exe": "b0fcfa6c8679c337bed130c400565c2dda6323f960265c1b41472da714053291",
+        "binw/std.trp": "31fc21c9e04b18fc3d6af500695ab4ff50bdfc2f6d166597087e77641a6d4c48"
+      }
+    }
+  }
+}

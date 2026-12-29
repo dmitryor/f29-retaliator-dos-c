@@ -1,0 +1,3 @@
+option eliminate
+option statics
+option showdead

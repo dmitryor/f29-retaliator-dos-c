@@ -1,0 +1,16 @@
+# Shipping RETALC.EXE entry. Keep this with the other wlink fragments in
+# tools/; src/i_start.asm is the code, this file is the link recipe.
+#
+# C objects are compiled -zl -zls, so they do not auto-request a C library or
+# Watcom's _cstart_. LIBRARY still searches small-model clibs.lib for the
+# 32-bit arith helpers the map is allowed to retain.
+#
+# OPTION START is required once that library is on the link: clibs.lib also
+# contains _cstart_, and wasm's END RetalDosEntry does not override it.
+# Without this line the image runs argv/heap/stdio startup instead of
+# RetalDosEntry.
+#
+# FLTPROF, the debug image, and the DOS tests omit this file and keep default
+# Watcom startup.
+option start=RetalDosEntry
+library clibs.lib

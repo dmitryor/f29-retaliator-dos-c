@@ -1,0 +1,21 @@
+{
+  "name": "DOSBox-X",
+  "source_repository": "https://github.com/joncampbell123/dosbox-x",
+  "builds": {
+    "debian-13": {
+      "version": "2025.02.01",
+      "release": "https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2025.02.01",
+      "distribution": "Debian 13 (trixie)",
+      "package": "dosbox-x",
+      "package_version": "2025.02.01+dfsg-3",
+      "sha256": "41daf2db8afbf6bb3f7644eba86a28eab8fccfb8feb4960c969ec9352d8779aa"
+    },
+    "ubuntu-24.04": {
+      "version": "2024.03.01",
+      "release": "https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2024.03.01",
+      "distribution": "Ubuntu 24.04 (noble)",
+      "package": "dosbox-x",
+      "package_version": "2024.03.01+dfsg-1build2"
+    }
+  }
+}

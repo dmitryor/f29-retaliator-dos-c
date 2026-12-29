@@ -1,0 +1,3 @@
+# Every adjacent FAR_DATA pair exceeds 64 KiB. Do not reorder or resize a
+# region without updating and running tools/check_dos_arena.py.
+order clname CODE clname BEGDATA clname DATA clname BSS clname STACK clname FAR_DATA segment SEG5 segment SEG2 segment SEG6 segment SEG7 segment SEG3 segment SEG8 segment SEG4 segment CSCRATCH

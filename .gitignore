@@ -1,0 +1,34 @@
+# Watcom and DOS build products
+*.obj
+*.o
+*.exe
+*.com
+*.map
+*.err
+*.lst
+*.lib
+
+# Host-side tools
+__pycache__/
+*.py[cod]
+
+# Editors and local configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project-local build/output directories
+build/
+out/
+dist/
+capture/
+
+# Original or extracted game material is never committed by default
+no-git/
+original/
+assets-local/
+
+# Optional developer overrides
+.env
+config/local.mk
